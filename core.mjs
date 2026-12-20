@@ -92,6 +92,7 @@ export function geofence(doc,points){
  });
 }
 export function repair(doc){
+ inspect(doc);
  const output=structuredClone(doc);let changes=0;
  function fix(g){
   if(!g)return;

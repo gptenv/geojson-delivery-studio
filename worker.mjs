@@ -22,7 +22,7 @@ const server=new x402ResourceServer(new HTTPFacilitatorClient({url:'https://faci
 const paid=new Hono();paid.onError(()=>json({error:'Payment service unavailable'},503));
 paid.use('/v1/pack',paymentMiddleware({'POST /v1/pack':{accepts:{scheme:'exact',network:'eip155:8453',price:'$30.00',payTo:wallet},description:'GeoJSON delivery batch',mimeType:'application/json',serviceName:'GeoJSON Delivery Studio',tags:['geojson','geospatial'],extensions:discovery}},server));
 paid.post('/v1/pack',async c=>c.json(await pack(c.env.input,true)));
-async function result(input){review(input,12)}
+async function result(input){await pack(input,true)}
 function options(origin){return {priceUsd:30,endpoint:origin+'/v1/pack',asset:'USDC',network:'eip155:8453',manual:{evm:wallet,bitcoin:'bc1q7x4n86m5u8lkekzlqjwqnx2fdjdzm0elgwuud5',interac:'jeremy@jeremycarter.ca',paypal:'jeremy@jeremycarter.ca'},terms:'Manual payments require delivery arrangement.'}}
 function mcp(m,origin){
  if(!m||m.jsonrpc!=='2.0'||typeof m.method!=='string')return json({jsonrpc:'2.0',id:m?.id??null,error:{code:-32600,message:'Invalid request'}});
