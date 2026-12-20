@@ -3,7 +3,7 @@
   "name": "io.github.gptenv/geojson-delivery-studio",
   "title": "GeoJSON Delivery Studio",
   "description": "Inspect GeoJSON data, test geofences and review ring repairs.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/gptenv/geojson-delivery-studio",
     "source": "github"
