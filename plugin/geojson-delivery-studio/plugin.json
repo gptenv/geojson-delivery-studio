@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "geojson-delivery-studio",
+  "version": "1.0.0",
+  "description": "Review GeoJSON deliveries.",
+  "author": {
+    "name": "gptenv"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/gptenv/geojson-delivery-studio",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "GeoJSON Delivery Studio",
+        "shortDescription": "Review geospatial data",
+        "longDescription": "Inspect GeoJSON, test geofences and review ring repairs.",
+        "developerName": "gptenv",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "Review this GeoJSON dataset.",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}
