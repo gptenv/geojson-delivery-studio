@@ -23,3 +23,5 @@ POST /v1/pack requests 30 USDC on Base through x402. GET /payments lists manual 
 ## Development
 
 Run `npm ci`, `npm test` and `npm run build:pages`. Deploy with `npx wrangler pages deploy pages --project-name geojson-delivery-studio --branch main`. MIT licensed. See THIRD_PARTY_NOTICES.md for attribution.
+
+A standalone Worker configuration is available in wrangler.worker.toml. After building the browser bundle, run `npx wrangler deploy --config wrangler.worker.toml` if the account has a free Worker slot. The production Pages deployment also runs the MCP server in the Cloudflare Workers runtime.

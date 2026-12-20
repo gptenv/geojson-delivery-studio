@@ -1,0 +1,9 @@
+name = "geojson-delivery-studio"
+main = "entry.mjs"
+compatibility_date = "2026-12-20"
+compatibility_flags = ["nodejs_compat", "global_fetch_strictly_public"]
+
+[[rules]]
+type = "Text"
+globs = ["**/*.html", "**/*.bundle"]
+fallthrough = true
